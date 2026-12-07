@@ -273,6 +273,7 @@ section.tight{padding:72px 0;}
 .leads-row{display:grid; grid-template-columns:repeat(2,1fr); gap:40px; margin-bottom:72px;}
 .lead-card{text-align:left; display:block;}
 .lead-card .ph{width:100%; aspect-ratio:1/1; border-radius:50%; overflow:hidden; margin-bottom:20px; border:1px solid var(--line); transition:box-shadow .2s ease;}
+.leads-row .lead-card .ph{max-width:66%;}
 .lead-card .ph img{width:100%; height:100%; object-fit:cover; object-position:top center;}
 .lead-card:hover .ph{box-shadow:0 18px 40px -16px rgba(10,40,72,0.35);}
 .lead-card h3{font-size:1.35rem; color:var(--navy);}
