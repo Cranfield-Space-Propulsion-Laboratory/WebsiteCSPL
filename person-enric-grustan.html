@@ -13,11 +13,13 @@
 <body>
 
 <header class="site">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
   <div class="nav-inner">
     <a class="brand" href="index.html">
       <img src="assets/images/logo_blanc.svg" alt="CSPL logo">
       <div class="brand-text">Cranfield Space Propulsion Laboratory</div>
     </a>
+    <label for="nav-toggle" class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></label>
     <nav class="links">
       <div class="has-dropdown">
         <a href="research.html">Research <span class="caret">&#9662;</span></a>
@@ -36,6 +38,18 @@
       <a href="#contact" class="nav-cta">Contact</a>
     </nav>
   </div>
+   <nav class="mobile-menu">
+    <a href="research.html">Research</a>
+    <a href="research-cpr.html" class="mobile-sub">Cryogenic Regeneration</a>
+    <a href="research-electrospray-manufacturing.html" class="mobile-sub">Electrospray Manufacturing</a>
+    <a href="research-ml-propellants.html" class="mobile-sub">ML Propellant Characterisation</a>
+    <a href="research-hydrogen-storage.html" class="mobile-sub">Long-term Hydrogen Storage</a>
+    <a href="research-metallic-plasma-thrusters.html" class="mobile-sub">Metallic Plasma Thrusters</a>
+    <a href="research-master-thesis-highlights.html" class="mobile-sub">Master Thesis Highlights</a>
+    <a href="people.html">People</a>
+    <a href="facilities.html">Facilities</a>
+    <a href="publications.html">Publications</a>
+  </nav>
 </header>
 
 <section class="plain-head" style="padding-bottom:40px;">
